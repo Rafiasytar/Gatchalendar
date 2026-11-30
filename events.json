@@ -2818,5 +2818,53 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/8b1808e30e9ee5e820e165b9605c49b5_5990213197090078061_transformed.jpg",
     "detailUrl": null
+  },
+  {
+    "id": "zzz-9bda55296766",
+    "gameId": "zzz",
+    "title": "Pre-Download Available Now",
+    "description": "Version 3.4 \"The Finality of the Day\" Pre-Download & Update Notice",
+    "longDescription": "Dear Proxies, Version 3.4 is now available for pre-download. Proxies can follow the instructions below to download part of the files in advance. This will allow you to access the game faster once the update maintenance ends. [Pre-Download Period] 2026/11/30 12:00 (UTC+8) – 2026/12/02 05:50 (UTC+8) [Pre-Download Details] ● PC The pre-download file is about 7 GB. ● Mobile (Android and iOS) The pre-download file is about 4 GB. ● PS5™ or PS5™ Pro The pre-download file is about 38 GB. ● Xbox Series X|S The pre-download file is about 24 GB. ※ Due to the large size of the download, please ensure that",
+    "startTime": "2026-11-30T12:00:00+08:00",
+    "endTime": "2026-12-02T05:50:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2025/07/09/4a2a7a267b3d5a5a836afcafc1099267_7584713317581991425_transformed.gif",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-4b2dd7ca7e8c",
+    "gameId": "zzz",
+    "title": "Filmgoer Thank-You Gift",
+    "description": "\"Filmgoer Thank-You Gift\" Event Details",
+    "longDescription": "Event Duration After the Version 3.4 update – 2027/01/13 05:59 (UTC+8) Event Rewards Event Details • During the event, purchasing Monochromes, New Eridu City Fund, cash-bought Gifts, and Inter-Knot Memberships all give specific amounts of commemorative ticket stubs. Accumulating commemorative ticket stubs will unlock corresponding rewards. • During the event, the maximum number of commemorative ticket stubs you can obtain is 15,000. • The commemorative ticket stub is a limited-time event item that can only be obtained and used during this event. It will be removed once the event ends. [Obtaini",
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2027-01-13T05:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/bb1dca047e9f626ea43c5d7e56958afc_3408615630793676910_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-c8b8ab143655",
+    "gameId": "zzz",
+    "title": "Lost in a Theatrical Dream",
+    "description": "\"Lost in a Theatrical Dream\" Event Details",
+    "longDescription": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • After the event begins, Proxies can complete the filming for \"Ere Prophecy Ends\" with Kafka and Robin. • Complete the limited-time reward missions to obtain the crossover-exclusive Bangboo Pom-Pom , Hamster Cage Pass , the event-exclusive title \"The Hunt Begins\" , Polychromes , and various upgrade materials. ※ Complete Main Story Season 3 Chapter 5 \"The Finality of the Day\" for the best ex",
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/c9b4864f6d4ae40f61bdfc51fd0aa411_7602539382273520861.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-40a736f83e40",
+    "gameId": "zzz",
+    "title": "V3.4 Limited-Time Channels",
+    "description": "Featured: Sunbringer, Robin, Dragonfire Mirage, Iridescent Starsong",
+    "longDescription": "Dear Proxies, The Agent and W-Engine Signal Search Event period is as follows: After the Version 3.4 Update – 2027/01/12 14:59 (server time) . The Signal Search Event includes the following content: \"Burning Night Into Day\" Signal Search Details During the event, the reception rate for the limited S-Rank Agent Sunbringer (Genesis Flare - Armorer) is significantly boosted! \"Dragonfire Mirage\" Signal Search Details During the event, the reception rate for the limited S-Rank W-Engine Dragonfire Mirage (Armorer) is significantly boosted! \"Radiant Timbre\" Signal Search Details During the event, the",
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2027-01-12T14:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/26/b37fd809097eae961219fd7e1431b039_378201721744407464_transformed.jpg",
+    "detailUrl": null
   }
 ]
