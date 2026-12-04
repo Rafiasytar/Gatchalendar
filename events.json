@@ -540,6 +540,18 @@
     "detailUrl": null
   },
   {
+    "id": "gi-bcd8a99c7933",
+    "gameId": "gi",
+    "title": "Genshin Impact · Memories of Teyvat Now Live!",
+    "description": "Genshin Impact · Memories of Teyvat is now live. Come flip through the pages of Teyvat's little moments with us.",
+    "longDescription": "Teyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat together with every Traveler. >> Click to Take Part in Event ● The Memory Gallery is now open with the \"Traveler\" and \"Paimon\" chapters. More chapters will be added for free over time, so stay tuned. 〓Event Duration〓 Starting December 4, 2026 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or above can participate in this event. 〓Event Notes〓 1. Please log in to the event using your HoYov",
+    "startTime": "2026-12-04T20:30:00+08:00",
+    "endTime": "2027-01-14T23:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/04e8d5c6bd9de1b0cf8f354b7971f47e_4173116993263531104_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "hsr-b8449dd2c677",
     "gameId": "hsr",
     "title": "Wishpower UP! Down with Voracity!",
@@ -605,7 +617,7 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.7 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-11-07T05:00:00+08:00",
+    "startTime": "2026-11-07T12:00:00+08:00",
     "endTime": "2026-12-21T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/aacaeb10e01d7922cd349ae6adae1d5b_7855367392222189577_transformed.png",
@@ -2970,9 +2982,21 @@
     "description": "",
     "longDescription": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal Search Details • Before Signal Searching for Bangboo, Proxies should select an S-Rank Bangboo. Upon obtaining an S-Rank Bangboo through Signal Search, the Signal is guaranteed to be the selected S-Rank Bangboo. · Once you select an S-Rank Bangboo, you can switch targets without resetting the number of Signal Searches, allowing you to retain your guarantee. ※ This channel is a Bangboo Channel. The Search count for guar",
     "startTime": "2026-12-02T11:00:00+08:00",
-    "endTime": "2027-01-13T05:59:59+08:00",
+    "endTime": "2027-01-12T16:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-4c31919ef2d6",
+    "gameId": "zzz",
+    "title": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
+    "description": "",
+    "longDescription": "Dear Proxies, Recently, we've noticed Proxies have expressed concern and dissatisfaction with the naming and design of a certain bond in \"Opening Act: Enter the Knight.\" This was originally designed to provide a richer combat experience. We sincerely apologize for any inconvenience caused by our lack of foresight. Urgent revisions to the affected content have now been completed. Thank you for your understanding and support. We hope you will continue to support Zenless Zone Zero.",
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2026-12-24T10:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
     "detailUrl": null
   },
   {
@@ -3045,18 +3069,6 @@
     "endTime": "2027-01-11T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/84b3a3ae3b052ea9fb8dd52e5ae5b281_6310567911645396160_transformed.png",
-    "detailUrl": null
-  },
-  {
-    "id": "zzz-aea56498b4f1",
-    "gameId": "zzz",
-    "title": "Note on Renaming a Certain Bond in \"Opening Act: Enter the Knight\"",
-    "description": "",
-    "longDescription": "Dear Proxies, Recently, we've noticed Proxies have expressed concern and dissatisfaction with the naming and design of a certain bond in \"Opening Act: Enter the Knight.\" This was originally designed to provide a richer combat experience. We sincerely apologize for any inconvenience caused by our lack of foresight. Urgent revisions to the affected content have now been completed. Thank you for your understanding and support. We hope you will continue to support Zenless Zone Zero.",
-    "startTime": "2026-12-03T00:00:00+08:00",
-    "endTime": "2026-12-24T23:59:00+08:00",
-    "type": "IN_GAME_EVENT",
-    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
     "detailUrl": null
   }
 ]
