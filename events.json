@@ -3082,5 +3082,17 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/3e6444562860797ca4b0d82c239dd8fc_3332466310042551308_transformed.png",
     "detailUrl": null
+  },
+  {
+    "id": "zzz-e18405d8c633",
+    "gameId": "zzz",
+    "title": "Speak Your Mind Tea Party!",
+    "description": "\"Speak Your Mind Tea Party!\" Event Details",
+    "longDescription": "Event Duration 2026/12/09 10:00 (server time) – 2027/01/04 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, Proxies can head to Cuppa Moment and join the three Sunbringers in inviting your friends in Roscaelifer to a tea party, getting to know one another better. • The event features 5 commission events in total: \"To Be a Tea Party Master!\", \"Dracaene's Tea Party,\" \"Eldreda's Tea Party,\" \"Lindverne's Tea Party,\" and \"The Sunbringers' Tea Party.\" Complete the previous commissi",
+    "startTime": "2026-12-09T10:00:00+08:00",
+    "endTime": "2027-01-04T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/33252264e0996d8428a33aa0df9219d2_2314672664636428626_transformed.png",
+    "detailUrl": null
   }
 ]
