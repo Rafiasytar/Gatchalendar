@@ -300,6 +300,42 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny"
   },
   {
+    "id": "endfield-b8e2761bc5cb",
+    "gameId": "endfield",
+    "title": "Sanity Supply",
+    "description": "Limited-Time Event",
+    "longDescription": "Sanity Supply (Limited-Time Event).",
+    "startTime": "2026-12-09T04:00:00+08:00",
+    "endTime": "2026-12-16T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Sanity_Supply_event.png/480px-Sanity_Supply_event.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Sanity_Supply"
+  },
+  {
+    "id": "endfield-9211f51bc8ad",
+    "gameId": "endfield",
+    "title": "Lucky Carrot's Games of Wonder",
+    "description": "Fun & Games Event",
+    "longDescription": "Lucky Carrot's Games of Wonder (Fun & Games Event).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder"
+  },
+  {
+    "id": "endfield-3db61d873ccd",
+    "gameId": "endfield",
+    "title": "RISE! MEGA ARENA!",
+    "description": "Challenge Event",
+    "longDescription": "RISE! MEGA ARENA! (Challenge Event).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!"
+  },
+  {
     "id": "endfield-d46d2dd1a357",
     "gameId": "endfield",
     "title": "Season of Wariness",
@@ -310,6 +346,18 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Echoes_of_War_event.png/480px-Echoes_of_War_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Season_of_Wariness"
+  },
+  {
+    "id": "endfield-54e06c7b4ad1",
+    "gameId": "endfield",
+    "title": "Workers' Guard: Roll Call",
+    "description": "Giveaway Event",
+    "longDescription": "Workers' Guard: Roll Call (Giveaway Event).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Workers%27_Guard:_Roll_Call"
   },
   {
     "id": "gi-9e50e56b3c32",
@@ -2992,7 +3040,7 @@
     "gameId": "zzz",
     "title": "Lost in a Theatrical Dream",
     "description": "\"Lost in a Theatrical Dream\" Event Details",
-    "longDescription": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • After the event begins, Proxies can complete the filming for \"Ere Prophecy Ends\" with Kafka and Robin. • Complete the limited-time reward missions to obtain the crossover-exclusive Bangboo Pom-Pom , Hamster Cage Pass , the event-exclusive title \"The Hunt Begins\" , Polychromes , and various upgrade materials. ※ Complete Main Story Season 3 Chapter 5 \"The Finality of the Day\" for the best ex",
+    "longDescription": "Event Duration After the Version 3.4 update – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • After the event begins, Proxies can complete the filming for \"Ere Prophecy Ends\" with Kafka and Robin. • Complete the limited-time reward missions to obtain the crossover-exclusive Bangboo Pom-Pom , Hamster Cage Pass , the event-exclusive title \"Ridu's Rising Star!\" , Polychromes , and various upgrade materials. ※ Complete Main Story Season 3 Chapter 5 \"The Finality of the Day\" for the bes",
     "startTime": "2026-12-02T11:00:00+08:00",
     "endTime": "2027-01-12T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
