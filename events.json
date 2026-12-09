@@ -300,6 +300,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny"
   },
   {
+    "id": "endfield-d46d2dd1a357",
+    "gameId": "endfield",
+    "title": "Season of Wariness",
+    "description": "Echoes of War Event",
+    "longDescription": "Season of Wariness (Echoes of War Event).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Echoes_of_War_event.png/480px-Echoes_of_War_event.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Season_of_Wariness"
+  },
+  {
     "id": "gi-9e50e56b3c32",
     "gameId": "gi",
     "title": "To Temper Thyself and Journey Far",
