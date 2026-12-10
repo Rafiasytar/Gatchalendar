@@ -876,6 +876,18 @@
     "detailUrl": null
   },
   {
+    "id": "hsr-614aed514190",
+    "gameId": "hsr",
+    "title": "Realm of the Strange",
+    "description": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
+    "longDescription": "Event Period 2026/12/11 04:00:00 - 2026/12/23 03:59:00 Participation Requirement Unlock Cavern of Corrosion: Path of Drifting Event Details During the Realm of the Strange event, get double rewards when you challenge and beat Cavern of Corrosion. You will get an additional set of rewards on top of default drops after consuming an event double reward opportunity and Trailblaze Power. During the event, the number of double reward opportunities is limited. The remaining usage count and maximum usage limit can be viewed in the \"Realm of the Strange\" event page. The double reward count will not res",
+    "startTime": "2026-12-11T04:00:00+08:00",
+    "endTime": "2026-12-23T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/aa1f4ee17c0746bd46a8693d44d95188_4093594952177495535_transformed.png",
+    "detailUrl": null
+  },
+  {
     "id": "nte-cbc3921e1343",
     "gameId": "nte",
     "title": "Bright Moon Special",
