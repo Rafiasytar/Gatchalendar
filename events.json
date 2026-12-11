@@ -2004,30 +2004,6 @@
     "detailUrl": "https://www.p5x-sea.com/news/en/view/20261202/436319bd.html"
   },
   {
-    "id": "wuwa-d22527afac61",
-    "gameId": "wuwa",
-    "title": "Horizon of Dawnbreak",
-    "description": "Featured Resonator Convene",
-    "longDescription": "Horizon of Dawnbreak is a Wuthering Waves Featured Resonator Convene.",
-    "startTime": "2025-11-20T10:30:00+08:00",
-    "endTime": "2025-12-11T09:59:59+08:00",
-    "type": "BANNER",
-    "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/1/1f/Horizon_of_Dawnbreak_2025-11-20.jpg/revision/latest",
-    "detailUrl": null
-  },
-  {
-    "id": "wuwa-d7728b910c50",
-    "gameId": "wuwa",
-    "title": "With Hushed Whispers",
-    "description": "Featured Resonator Convene",
-    "longDescription": "With Hushed Whispers is a Wuthering Waves Featured Resonator Convene.",
-    "startTime": "2025-11-20T10:30:00+08:00",
-    "endTime": "2025-12-11T09:59:59+08:00",
-    "type": "BANNER",
-    "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/b/b7/With_Hushed_Whispers_2025-11-20.jpg/revision/latest",
-    "detailUrl": null
-  },
-  {
     "id": "wuwa-1479866a0bb3",
     "gameId": "wuwa",
     "title": "Neptune's Lullaby",
@@ -3165,6 +3141,18 @@
     "endTime": "2027-01-04T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/33252264e0996d8428a33aa0df9219d2_2314672664636428626_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-60e5bed5f713",
+    "gameId": "zzz",
+    "title": "Advanced Bounty: Area Patrol",
+    "description": "\"Advanced Bounty: Area Patrol\" Event Details",
+    "longDescription": "Event Duration 2026/12/14 04:00 (server time) – 2026/12/19 03:59 (server time) Requirements Reach Inter-Knot Lv. 21, complete the Reputation Rank-Up Mission \"Path of the Proxy I\", and unlock Area Patrol to participate Event Details • During the \"Advanced Bounty: Area Patrol\" event, Proxies can go into Area Patrol and clear any stage to obtain double rewards! • During the event, 2 challenges will be buffed each day. Buffs will be reset daily at 04:00 (server time).",
+    "startTime": "2026-12-14T04:00:00+08:00",
+    "endTime": "2026-12-19T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/f571e13259ca792fc67cb7409cd8e76d_5800619550305031101_transformed.png",
     "detailUrl": null
   }
 ]
