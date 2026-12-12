@@ -360,6 +360,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Workers%27_Guard:_Roll_Call"
   },
   {
+    "id": "endfield-0da062600c0d",
+    "gameId": "endfield",
+    "title": "Workers' Guards: Roll Call",
+    "description": "Giveaway Event",
+    "longDescription": "Workers' Guards: Roll Call (Giveaway Event).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Workers%27_Guards:_Roll_Call"
+  },
+  {
     "id": "gi-9e50e56b3c32",
     "gameId": "gi",
     "title": "To Temper Thyself and Journey Far",
@@ -684,12 +696,12 @@
     "detailUrl": null
   },
   {
-    "id": "hsr-b7ece8a724c4",
+    "id": "hsr-30ac725d0633",
     "gameId": "hsr",
     "title": "Nameless Honor Update",
     "description": "Version 4.7 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-11-07T12:00:00+08:00",
+    "startTime": "2026-11-06T23:00:00+08:00",
     "endTime": "2026-12-21T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/aacaeb10e01d7922cd349ae6adae1d5b_7855367392222189577_transformed.png",
@@ -1668,6 +1680,54 @@
     "detailUrl": "https://game8.co/games/Neverness-to-Everness/archives/608874"
   },
   {
+    "id": "nte-5329dc543fc2",
+    "gameId": "nte",
+    "title": "Encryption Special",
+    "description": "Limited Banner",
+    "longDescription": null,
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2026-12-23T05:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://img.game8.co/wfngvlzbp1k7qtzvmpc37sdfiidw",
+    "detailUrl": "https://game8.co/games/Neverness-to-Everness/archives/642418"
+  },
+  {
+    "id": "nte-ad2f7b22fed4",
+    "gameId": "nte",
+    "title": "Forsaken Path (Rerun)",
+    "description": "Limited Banner",
+    "longDescription": null,
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2026-12-23T05:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://img.game8.co/8ij1cwpqf4rp56j0yv1f4o5mj3rf",
+    "detailUrl": "https://game8.co/games/Neverness-to-Everness/archives/606538"
+  },
+  {
+    "id": "nte-9360756e21a3",
+    "gameId": "nte",
+    "title": "Offline Equations",
+    "description": "Limited Banner",
+    "longDescription": null,
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2026-12-23T05:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://img.game8.co/dqtn44y24qtnus26de9ghvx67kjp",
+    "detailUrl": "https://game8.co/games/Neverness-to-Everness/archives/642422"
+  },
+  {
+    "id": "nte-7537a25d151e",
+    "gameId": "nte",
+    "title": "Pursuit Special (Rerun)",
+    "description": "Limited Banner",
+    "longDescription": null,
+    "startTime": "2026-12-02T11:00:00+08:00",
+    "endTime": "2026-12-23T05:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://img.game8.co/4540921/ed90063f62288194a3173b075d9b3c9d.png/show",
+    "detailUrl": "https://game8.co/games/Neverness-to-Everness/archives/606543"
+  },
+  {
     "id": "p5x-5b2397798fce",
     "gameId": "p5x",
     "title": "Login Bonus (Ver. 4.8)",
@@ -2628,18 +2688,6 @@
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/625197"
   },
   {
-    "id": "wuwa-12831ed25656",
-    "gameId": "wuwa",
-    "title": "Chord Cleansing",
-    "description": "Limited-Time Event",
-    "longDescription": null,
-    "startTime": "2026-11-04T10:00:00+08:00",
-    "endTime": "2026-12-21T03:59:59+08:00",
-    "type": "IN_GAME_EVENT",
-    "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show",
-    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/457211"
-  },
-  {
     "id": "wuwa-55e2c7faaf59",
     "gameId": "wuwa",
     "title": "Bloom of Yesterday's Dreamsoil",
@@ -2658,7 +2706,7 @@
     "description": "Limited-Time Event",
     "longDescription": null,
     "startTime": "2026-11-12T11:00:00+08:00",
-    "endTime": "2026-12-03T09:59:59+08:00",
+    "endTime": "2026-12-21T03:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/q6r4gha4vyeali4dhkf9gq0tfn21",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/637716"
@@ -2670,7 +2718,7 @@
     "description": "Limited-Time Event",
     "longDescription": null,
     "startTime": "2026-11-12T11:00:00+08:00",
-    "endTime": "2026-12-03T09:59:59+08:00",
+    "endTime": "2026-12-21T03:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/4543891/11da7769caba76502ab36390593dd33d.png/show",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/607465"
@@ -2682,7 +2730,7 @@
     "description": "Limited-Time Event",
     "longDescription": null,
     "startTime": "2026-11-12T11:00:00+08:00",
-    "endTime": "2026-12-03T09:59:59+08:00",
+    "endTime": "2026-12-21T03:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/mbzjre4e1yrhi6a1cguriulnrotk",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/636103"
@@ -2808,6 +2856,18 @@
     "detailUrl": null
   },
   {
+    "id": "wuwa-51b3bce5cc14",
+    "gameId": "wuwa",
+    "title": "Ascendant Aces",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-07T10:00:00+08:00",
+    "endTime": "2026-12-21T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/456482"
+  },
+  {
     "id": "wuwa-1f80dda370ce",
     "gameId": "wuwa",
     "title": "Whither the Wind",
@@ -2818,6 +2878,18 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/loy3fn30mjya4p6vr7cvu7i04c90",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/637717"
+  },
+  {
+    "id": "wuwa-8b6c9e1ff340",
+    "gameId": "wuwa",
+    "title": "Chord Cleansing",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-21T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/457211"
   },
   {
     "id": "zzz-7d977ab96434",
