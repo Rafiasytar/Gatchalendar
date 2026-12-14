@@ -368,7 +368,7 @@
     "startTime": "2026-12-16T12:00:00+08:00",
     "endTime": "2027-01-07T06:00:00+08:00",
     "type": "IN_GAME_EVENT",
-    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Workers%27_Guards_Roll_Call_event.png/480px-Workers%27_Guards_Roll_Call_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Workers%27_Guards:_Roll_Call"
   },
   {
@@ -636,6 +636,102 @@
     "detailUrl": null
   },
   {
+    "id": "gi-1067d44d1d22",
+    "gameId": "gi",
+    "title": "Adventurer's Booster Bundles",
+    "description": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
+    "longDescription": "Round 54 of Adventurer's Booster Bundles is available for a limited time in the Shop! 〓Adventurer's Instructional Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Virtuous Share Bundle ×25, Mora ×150,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to three times in total. ※ Virtuous Share Bundle: After usage, you can select any one 3-star Talent Level-Up Material from all the options available in the current Version. 〓Adventurer's Jumbo Ore",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2026-12-30T23:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-8252299ae4cb",
+    "gameId": "gi",
+    "title": "Bequeathed Bounty",
+    "description": "\"Bequeathed Bounty\" Event Details",
+    "longDescription": "Travelers can earn rich rewards in \"Bequeathed Bounty\" during the event duration. Unlock Gnostic Hymn or Gnostic Chorus to further earn Intertwined Fate and a designated 4-star weapon ! Purchase Gnostic Chorus directly to get the exclusive BP namecard \"Travel Notes: Bequeathed Bounty\" and Furnishing Blueprint \"A Gift for Lifting the Veil\" and Dust of Enlightenment. 〓Event Duration〓 After the Version 7.3 update – 2027/01/25 03:59 〓Eligibility〓 Adventure Rank 20 or above 〓Event Details〓 ● Sojourner's Battle Pass will be unlocked by default every BP Period. Travelers can also unlock either Gnosti",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-25T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/a88a99e2bf9c6aaeff0cb47ff282c963_720440476232388931_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-de7bcb039465",
+    "gameId": "gi",
+    "title": "Contest Season",
+    "description": "\"Contest Season\" Season Opening Announcement",
+    "longDescription": "Season Duration〓 Preparation Phase: After the Version 7.3 update – 2026/12/17 09:59 Play Phase: 2026/12/17 10:00 – 2027/01/26 03:59 Showcase Phase: 2027/01/26 04:00 – End of Version 7.3 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Season Details〓 ● Each season consists of three phases: Preparation Phase, Play Phase, and Showcase Phase. ● During the Play Phase, Travelers can earn points or leaderboard scores by participating in Wonderlands that feature ranks or leaderboards. ※ In some Wonderlands, points and leaderboard scores cannot be earned through Room Mode. For specific",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-26T04:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/ab189dab91079c9f3027170b88cd13b7_654223192199728855_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-033ea655b7a3",
+    "gameId": "gi",
+    "title": "Event Wish: Darkest Night Turns to Dawn",
+    "description": "Featured: Anastasya",
+    "longDescription": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) After the Version 7.3 update — 2027/01/05 17:59 \"Frostcrown Revival\" Anastasya (Cryo) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● During this event wish, the event-exclusive 5-star character \"Frostcrown Revival\" Anastasya (Cryo) will receive a huge drop-rate boost ! ● During this event wish, the 4-star characters \"Swift-",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-05T17:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-1832ae0e1b20",
+    "gameId": "gi",
+    "title": "Event Wish: Epitome Invocation",
+    "description": "Featured: Silverdawn (Bow) and Torrents of Spring (Claymore)",
+    "longDescription": "Travelers, stock up on weapons and characters in \"Epitome Invocation\" to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Weapons (5-Star) Featured Weapons (4-Star) After the Version 7.3 update — 2027/01/05 17:59 Silverdawn (Bow) Torrents of Spring (Claymore) Breezeborne Refrain (Bow) Lion's Roar (Sword) Rainslasher (Claymore) Favonius Lance (Polearm) Sacrificial Fragments (Catalyst) ● During this event wish, the event-exclusive 5-star weapons Silverdawn (Bow) and Torrents of Spring (Claymore) will receive a huge drop-rate boost ! ● During the event wish",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-05T17:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-2580036b245c",
+    "gameId": "gi",
+    "title": "Event Wish: In the Pale Star's Service",
+    "description": "Featured: Danica",
+    "longDescription": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) After the Version 7.3 update — 2027/01/05 17:59 \"Winter Palace's Attendant Shadow\" Danica (Electro) \"Swift-Striding Hound\" Alyosha (Electro) \"Fantastical Evening Star\" Layla (Cryo) \"Harmless Sweetie\" Sucrose (Anemo) ● During this event wish, the event-exclusive 5-star character \"Winter Palace's Attendant Shadow\" Danica (Electro) will receive a huge drop-rate boost ! ● During this event wish, t",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-05T17:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-099a76d6e6ec",
+    "gameId": "gi",
+    "title": "GI TCG: The Forge Realm's Temper",
+    "description": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
+    "longDescription": "Event Rewards〓 〓Event Duration〓 Available throughout the entirety of Version 7.3 〓Eligibility〓 Adventure Rank 32 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" And complete the World Quest \"Battlefield of Dice, Cats, and Cards\" 〓Event Details〓 ● After the event starts, Travelers can go to Prince at The Cat's Tail to select stages to challenge. ● This event includes 4 stages and some stages will have special victory and defeat conditions. Each stage also has specific rules related to the victory and defeat conditions. ● Fully utilize the special rules and avoi",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-27T05:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/233c6a90dce605704bba99efe3583062_580634854721065214.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-3aa8f060a8c9",
+    "gameId": "gi",
+    "title": "Raiment Collection: Valor Unbound",
+    "description": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
+    "longDescription": "Event Duration〓 After the Version 7.3 update – 2027/01/27 05:59 〓Event Rewards〓 A \"Frostline Carver\" Manekin Cosmetics Set of your choice and Geodes of Replication 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the event, Travelers can obtain corresponding \"Treasured Insights\" and Geodes of Replication by completing Treasured Quests. Rewards from these quests are subject to a weekly limit. ● During the event, once your total accumulated \"Treasured Insights\" reach the required amount, you can claim the Manekin Cosmetics Set \"Frostline Carver.\" ● Before ",
+    "startTime": "2026-12-16T11:00:00+08:00",
+    "endTime": "2027-01-27T05:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/4c5a61021b43650566ac999904e2ac7a_6009754779508212703_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "hsr-b8449dd2c677",
     "gameId": "hsr",
     "title": "Wishpower UP! Down with Voracity!",
@@ -701,7 +797,7 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.7 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-11-07T05:00:00+08:00",
+    "startTime": "2026-11-07T12:00:00+08:00",
     "endTime": "2026-12-21T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/aacaeb10e01d7922cd349ae6adae1d5b_7855367392222189577_transformed.png",
@@ -3225,6 +3321,18 @@
     "endTime": "2026-12-19T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/f571e13259ca792fc67cb7409cd8e76d_5800619550305031101_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-2a14f74c08f5",
+    "gameId": "zzz",
+    "title": "Unbelievable Heart!",
+    "description": "\"Unbelievable Heart!\" Event Details",
+    "longDescription": "Event Duration 2026/12/16 10:00 (server time) – 2027/01/04 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, Proxies can head to Aurelia Academy's Event-Planning Schoolgirl to participate. • In the event, Proxies can check up to 14 love notes with the Event-Planning Schoolgirl . Logging in each day will let you check one note immediately. Spending Battery Charge for the first time each day will give you a Heart Card. Consume 1 Heart Card to check 1 more love note. • When check",
+    "startTime": "2026-12-16T10:00:00+08:00",
+    "endTime": "2027-01-04T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/14/8b5f2b59c41ba98c2a1cd59a95377922_3146958467854693497_transformed.png",
     "detailUrl": null
   }
 ]
