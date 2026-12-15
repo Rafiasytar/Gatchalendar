@@ -320,7 +320,7 @@
     "startTime": "2026-12-16T12:00:00+08:00",
     "endTime": "2027-01-07T06:00:00+08:00",
     "type": "IN_GAME_EVENT",
-    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Lucky_Carrot%27s_Games_of_Wonder_event.png/480px-Lucky_Carrot%27s_Games_of_Wonder_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder"
   },
   {
@@ -332,7 +332,7 @@
     "startTime": "2026-12-16T12:00:00+08:00",
     "endTime": "2027-01-07T06:00:00+08:00",
     "type": "IN_GAME_EVENT",
-    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/RISE%21_MEGA_ARENA%21_event.png/480px-RISE%21_MEGA_ARENA%21_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!"
   },
   {
@@ -3220,7 +3220,7 @@
     "gameId": "zzz",
     "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Outfit",
     "description": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-    "longDescription": "There is a known issue where Proxies tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen were not correctly redirected to the Starlit Stroll Limited Gift purchase screen. Resolution: 1. During Version 3.4, a confirmation prompt has been added when purchasing the Moonlit Promenade outfit individually. 2. Proxies who purchased the Moonlit Promenade outfit (2,680 Monochromes) before 2026/12/06 23:59, and who also purchased the Starlit Stroll Special Supply (700 Monochromes) before the Version 3.5 update, will receive a refund of 400 Monochromes via in-game mail after th",
+    "longDescription": "There is a known issue where Proxies tapping the \"Buy\" button on Agent Sunbringer's Moonlit Promenade outfit screen were not correctly redirected to the Starlit Stroll Limited Gift purchase screen. Resolution: 1. During Version 3.4, a confirmation prompt has been added when purchasing the Moonlit Promenade outfit individually. 2. Proxies who purchased the Moonlit Promenade outfit (2,680 Monochromes) before 2026/12/06 23:59（UTC+8）, and who also purchased the Starlit Stroll Special Supply (700 Monochromes) before the Version 3.5 update, will receive a refund of 400 Monochromes via in-game mail a",
     "startTime": "2026-12-02T11:00:00+08:00",
     "endTime": "2027-01-13T05:59:59+08:00",
     "type": "BANNER",
