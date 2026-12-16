@@ -324,6 +324,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder"
   },
   {
+    "id": "endfield-173a1a070fd5",
+    "gameId": "endfield",
+    "title": "Precious Scarlet",
+    "description": "Headhunting",
+    "longDescription": "Precious Scarlet - Headhunting (operator banner).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T11:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": null,
+    "detailUrl": "https://endfield.wiki.gg/wiki/Special:Upload?wpDestFile=Precious_Scarlet_banner.png"
+  },
+  {
     "id": "endfield-3db61d873ccd",
     "gameId": "endfield",
     "title": "RISE! MEGA ARENA!",
@@ -334,6 +346,18 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/RISE%21_MEGA_ARENA%21_event.png/480px-RISE%21_MEGA_ARENA%21_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!"
+  },
+  {
+    "id": "endfield-76ae93080902",
+    "gameId": "endfield",
+    "title": "Scarlet Claws Issue",
+    "description": "Weapon Issue",
+    "longDescription": "Scarlet Claws Issue - Arsenal Issue (weapon banner).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T05:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": null,
+    "detailUrl": "https://endfield.wiki.gg/wiki/Special:Upload?wpDestFile=Scarlet_Claws_issue.png"
   },
   {
     "id": "endfield-d46d2dd1a357",
@@ -732,6 +756,18 @@
     "detailUrl": null
   },
   {
+    "id": "gi-cc1aeee0f107",
+    "gameId": "gi",
+    "title": "A Study in Divergence",
+    "description": "\"A Study in Divergence\" Event: Difference Check Challenge",
+    "longDescription": "Event Rewards〓 〓Event Duration〓 2026/12/18 10:00 – 2026/12/28 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapter VII: Act VIII \"The World She Loves\" and the World Quest \"The Long-Failed 'Graph Adversarial Technology'\" first to get the best experience from this event. 〓Event Details〓 ● During the event, Travelers will put their observation skills to the test using a specially designed Kamera. Rotate the view and zoom in or out to examine both the 3D Intended and Divergent Scenes from dif",
+    "startTime": "2026-12-18T10:00:00+08:00",
+    "endTime": "2026-12-28T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "hsr-b8449dd2c677",
     "gameId": "hsr",
     "title": "Wishpower UP! Down with Voracity!",
@@ -792,12 +828,12 @@
     "detailUrl": null
   },
   {
-    "id": "hsr-b7ece8a724c4",
+    "id": "hsr-30ac725d0633",
     "gameId": "hsr",
     "title": "Nameless Honor Update",
     "description": "Version 4.7 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-11-07T12:00:00+08:00",
+    "startTime": "2026-11-06T23:00:00+08:00",
     "endTime": "2026-12-21T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/aacaeb10e01d7922cd349ae6adae1d5b_7855367392222189577_transformed.png",
@@ -2158,6 +2194,78 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
     "detailUrl": "https://www.p5x-sea.com/news/en/view/20261202/436319bd.html"
+  },
+  {
+    "id": "p5x-a678bbe27d38",
+    "gameId": "p5x",
+    "title": "Harmonious Gallery",
+    "description": "Ver. 5.0 Event",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2026-12-24T05:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
+  },
+  {
+    "id": "p5x-162a1017267d",
+    "gameId": "p5x",
+    "title": "Login Bonus (Ver. 5.0)",
+    "description": "Ver. 5.0 Event",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2027-01-01T09:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
+  },
+  {
+    "id": "p5x-d6892ce4aa23",
+    "gameId": "p5x",
+    "title": "Most Wanted Phantom Idol Contracts: Shieldmaiden Motoha (5★)",
+    "description": "Ver. 5.0 Banner",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2027-01-15T09:59:59+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
+  },
+  {
+    "id": "p5x-be8f270ec3db",
+    "gameId": "p5x",
+    "title": "Phantom Pass Update Season (Ver. 5.0)",
+    "description": "Ver. 5.0 Event",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2027-01-27T09:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
+  },
+  {
+    "id": "p5x-9a3b4fc81944",
+    "gameId": "p5x",
+    "title": "Shadow Hunt",
+    "description": "Ver. 5.0 Event",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2027-01-27T09:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": null,
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
+  },
+  {
+    "id": "p5x-764561cfd010",
+    "gameId": "p5x",
+    "title": "Uncover the Unknown! Abyss Zone Exploration Team",
+    "description": "Ver. 5.0 Event",
+    "longDescription": null,
+    "startTime": "2026-12-18T15:00:00+08:00",
+    "endTime": "2027-01-01T04:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
+    "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
   },
   {
     "id": "wuwa-1479866a0bb3",
