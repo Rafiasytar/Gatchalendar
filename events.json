@@ -294,7 +294,7 @@
     "description": "Challenge Event",
     "longDescription": "Monumental Revelation: Tyranny (Challenge Event).",
     "startTime": "2026-12-02T12:00:00+08:00",
-    "endTime": "2026-12-09T04:00:00+08:00",
+    "endTime": "2026-12-23T04:00:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Monumental_Revelation_Tyranny_event.png/480px-Monumental_Revelation_Tyranny_event.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny"
@@ -1061,8 +1061,8 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.8 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-12-19T00:00:00+08:00",
-    "endTime": "2027-01-31T14:59:00+08:00",
+    "startTime": "2026-12-19T13:00:00+08:00",
+    "endTime": "2027-02-01T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
     "detailUrl": null
