@@ -653,8 +653,8 @@
     "title": "Genshin Impact · Memories of Teyvat Now Live!",
     "description": "Genshin Impact · Memories of Teyvat is now live. Come flip through the pages of Teyvat's little moments with us.",
     "longDescription": "Teyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat together with every Traveler. >> Click to Take Part in Event ● The Memory Gallery is now open with the \"Traveler\" and \"Paimon\" chapters. More chapters will be added for free over time, so stay tuned. 〓Event Duration〓 Starting December 4, 2026 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or above can participate in this event. 〓Event Notes〓 1. Please log in to the event using your HoYov",
-    "startTime": "2026-12-04T07:30:00+08:00",
-    "endTime": "2027-01-14T10:59:59+08:00",
+    "startTime": "2026-12-04T20:30:00+08:00",
+    "endTime": "2027-01-14T23:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/04e8d5c6bd9de1b0cf8f354b7971f47e_4173116993263531104_transformed.jpg",
     "detailUrl": null
@@ -777,6 +777,18 @@
     "endTime": "2026-12-28T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-d2836d9319e9",
+    "gameId": "gi",
+    "title": "Stygian Onslaught",
+    "description": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+    "longDescription": "Event Rewards〓 〓Event Duration〓 Event Duration: 2026/12/23 10:00 - 2027/01/26 03:59 Disturbance Outbreak: 2026/12/23 10:00 - 2027/01/02 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete Archon Quest \"Perilous Trail\" first to get the best experience from this event. 〓Event Details〓 ● Challenge gameplay: You must select a difficulty first. After you enter a challenge, you must complete 3 phases, for a total of 3 time-limited battles. The challenge is considered complete once all opponents in all 3 battles are be",
+    "startTime": "2026-12-23T10:00:00+08:00",
+    "endTime": "2027-01-26T03:59:00+08:00",
+    "type": "ENDGAME",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg",
     "detailUrl": null
   },
   {
@@ -1049,8 +1061,8 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.8 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-12-19T13:00:00+08:00",
-    "endTime": "2027-02-01T03:59:00+08:00",
+    "startTime": "2026-12-19T00:00:00+08:00",
+    "endTime": "2027-01-31T14:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
     "detailUrl": null
@@ -3465,6 +3477,42 @@
     "endTime": "2027-01-04T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/14/8b5f2b59c41ba98c2a1cd59a95377922_3146958467854693497_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-c23c96fb1a8b",
+    "gameId": "zzz",
+    "title": "'En-Nah' Into Your Lap",
+    "description": "\"'En-Nah' Into Your Lap\" Event Details",
+    "longDescription": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details During the \"'En-Nah' Into Your Lap\" event, players can log in for a total of 7 days to obtain Boopon ×10 !",
+    "startTime": "2026-12-23T10:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/bc59d22baa9dcab799c760d5d677b667_2717603250646503040_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-9365182f52d7",
+    "gameId": "zzz",
+    "title": "Operation Maximum Decibels",
+    "description": "\"Operation Maximum Decibels\" Event Details",
+    "longDescription": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate Event Details • During the event, head to Fantasy Resort and speak with the Bangboo to take command of the music equipment and begin the Bangboo music festival! • New tracks will unlock each day throughout the event, with a total of 5 songs available. Each song features two difficulty levels: \"Easy\" and \"Hard.\" Proxies must follow the rhythm and deliver a successful performance. • Complete the event to ",
+    "startTime": "2026-12-23T10:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/0fd539b4828e42602119d603fd7d770f_6957058415951424287_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-d3735a215ffe",
+    "gameId": "zzz",
+    "title": "Starbound Rendezvous",
+    "description": "\"Starbound Rendezvous\" Event Details",
+    "longDescription": "Event Duration 2026/12/23 10:00 (server time) – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details • Log in for a total of 7 days during the \"Starbound Rendezvous\" event to receive Polychrome ×240 , Proxy Accessory \"Pom-Pom Plush\" , and more rewards!",
+    "startTime": "2026-12-23T10:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/43f7090631ae4e044045fd2e9d09abef_6331123466476352234_transformed.png",
     "detailUrl": null
   }
 ]
