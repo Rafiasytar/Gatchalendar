@@ -2940,6 +2940,18 @@
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/456482"
   },
   {
+    "id": "wuwa-e40e9590dd7d",
+    "gameId": "wuwa",
+    "title": "Beyond the Waves",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-10-29T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/siskjojvga929nduvse1424n8ptr",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/484720"
+  },
+  {
     "id": "wuwa-b957d75b8527",
     "gameId": "wuwa",
     "title": "Past Dreams, Traced Seals",
@@ -3144,6 +3156,42 @@
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/637717"
   },
   {
+    "id": "wuwa-783aa06039d2",
+    "gameId": "wuwa",
+    "title": "New Federation Encounters",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-12T10:00:00+08:00",
+    "endTime": "2026-12-22T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/9pcech9m560mlmtf440y1kclcm3z",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/649895"
+  },
+  {
+    "id": "wuwa-db513443cbfd",
+    "gameId": "wuwa",
+    "title": "Behold, New Federation's Tomorrow!",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/4dut43bbohhh78p4n0q61xdu7cbv",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651545"
+  },
+  {
+    "id": "wuwa-9ee99d16fbb1",
+    "gameId": "wuwa",
+    "title": "Buffalo Gold Rush",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/brcju6ssgvnnpv0tnmhweytjyq0t",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651592"
+  },
+  {
     "id": "wuwa-8b6c9e1ff340",
     "gameId": "wuwa",
     "title": "Chord Cleansing",
@@ -3154,6 +3202,114 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/457211"
+  },
+  {
+    "id": "wuwa-a0a08515047b",
+    "gameId": "wuwa",
+    "title": "Dream in the Shell",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/mjtw4tn2xnc0o4c6agzzpu85wr3a",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651560"
+  },
+  {
+    "id": "wuwa-3d03ca2276f7",
+    "gameId": "wuwa",
+    "title": "New Fed, Old Scars",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/ii2ahmf43i438oj8l2h6o5fsgs8g",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651575"
+  },
+  {
+    "id": "wuwa-a5ce03363a45",
+    "gameId": "wuwa",
+    "title": "New Federation: An Invitation",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/ka7j2fd5whbxn4uwv6fawk6lpjgg",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651525"
+  },
+  {
+    "id": "wuwa-1c64293a7c29",
+    "gameId": "wuwa",
+    "title": "Square Up: Game of Fate",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/9xtiprx2opjnrvnfilw4kh7sdgft",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651107"
+  },
+  {
+    "id": "wuwa-f706eedaede7",
+    "gameId": "wuwa",
+    "title": "Sync Simulation",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/djtx56ljpy1musrvqcig069es0gp",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651549"
+  },
+  {
+    "id": "wuwa-178a314b3450",
+    "gameId": "wuwa",
+    "title": "Traces of the Past",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-14T10:00:00+08:00",
+    "endTime": "2026-12-17T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/9ldk5aa5msqdpmjghce6qhuz0u0w",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651570"
+  },
+  {
+    "id": "wuwa-1b8677b4ef9d",
+    "gameId": "wuwa",
+    "title": "Back to Solaris",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-02T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/037m24hcn0trpdy2qp0ea5po82do",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/546269"
+  },
+  {
+    "id": "wuwa-edb43914e414",
+    "gameId": "wuwa",
+    "title": "Gifts of Wilderness",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/5o9ghzqhzshtu6sk8jotah2vveuo",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651217"
+  },
+  {
+    "id": "wuwa-e94e89b3bc92",
+    "gameId": "wuwa",
+    "title": "Sweetdream Tuning",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/4521401/cf972fa9fe34e2567f0de4e45a39af13.png/show",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/603717"
   },
   {
     "id": "zzz-7d977ab96434",
