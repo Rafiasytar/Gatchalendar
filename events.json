@@ -1092,6 +1092,18 @@
     "detailUrl": null
   },
   {
+    "id": "hsr-61de09cdb185",
+    "gameId": "hsr",
+    "title": "Astral Theater Vol. 4 Event Music OST Officially Released",
+    "description": "",
+    "longDescription": "Hello, Trailblazers! Honkai: Star Rail's new event music album, Astral Theater Vol. 4, has officially launched! The album includes 31 original tracks created by the HOYO-MiX music team for Honkai: Star Rail. We welcome all Trailblazers to have a listen. Check it out",
+    "startTime": "2026-12-24T14:00:00+08:00",
+    "endTime": "2026-12-31T23:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/762dbfde3e7320815fe42ef885c37050_2259805432673322282_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "nte-cbc3921e1343",
     "gameId": "nte",
     "title": "Bright Moon Special",
@@ -2362,30 +2374,6 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://www.p5x-sea.com/news/CmsnewsImg/0/build/en%C3%A6%C2%B4%C2%BB%C3%A5%C2%8A%C2%A8%C3%A5%C2%85%C2%AC%C3%A5%C2%91%C2%8A_1920x1080.jpg",
     "detailUrl": "https://www.p5x-sea.com/news/en/view/20261216/63f77d85.html"
-  },
-  {
-    "id": "wuwa-1479866a0bb3",
-    "gameId": "wuwa",
-    "title": "Neptune's Lullaby",
-    "description": "Featured Resonator Convene",
-    "longDescription": "Neptune's Lullaby is a Wuthering Waves Featured Resonator Convene.",
-    "startTime": "2025-12-11T10:00:00+08:00",
-    "endTime": "2025-12-24T11:59:59+08:00",
-    "type": "BANNER",
-    "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/f/fd/Neptune%27s_Lullaby_2025-12-11.jpg/revision/latest",
-    "detailUrl": null
-  },
-  {
-    "id": "wuwa-6dc215facc6d",
-    "gameId": "wuwa",
-    "title": "Requiem Without End",
-    "description": "Featured Resonator Convene",
-    "longDescription": "Requiem Without End is a Wuthering Waves Featured Resonator Convene.",
-    "startTime": "2025-12-11T10:00:00+08:00",
-    "endTime": "2025-12-24T11:59:59+08:00",
-    "type": "BANNER",
-    "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/4/42/Requiem_Without_End_2025-12-11.jpg/revision/latest",
-    "detailUrl": null
   },
   {
     "id": "wuwa-601b16bf9403",
