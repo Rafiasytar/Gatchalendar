@@ -653,8 +653,8 @@
     "title": "Genshin Impact · Memories of Teyvat Now Live!",
     "description": "Genshin Impact · Memories of Teyvat is now live. Come flip through the pages of Teyvat's little moments with us.",
     "longDescription": "Teyvat in a Nutshell is a commemorative album filled with the stories and experiences the development team has gathered along the way. We also hope to keep preserving the moments that make up Teyvat together with every Traveler. >> Click to Take Part in Event ● The Memory Gallery is now open with the \"Traveler\" and \"Paimon\" chapters. More chapters will be added for free over time, so stay tuned. 〓Event Duration〓 Starting December 4, 2026 〓Eligibility〓 Travelers who have reached Adventure Rank 1 or above can participate in this event. 〓Event Notes〓 1. Please log in to the event using your HoYov",
-    "startTime": "2026-12-04T20:30:00+08:00",
-    "endTime": "2027-01-14T23:59:59+08:00",
+    "startTime": "2026-12-04T13:30:00+08:00",
+    "endTime": "2027-01-14T16:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/04e8d5c6bd9de1b0cf8f354b7971f47e_4173116993263531104_transformed.jpg",
     "detailUrl": null
@@ -3558,7 +3558,7 @@
     "description": "",
     "longDescription": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal Search Details • Before Signal Searching for Bangboo, Proxies should select an S-Rank Bangboo. Upon obtaining an S-Rank Bangboo through Signal Search, the Signal is guaranteed to be the selected S-Rank Bangboo. · Once you select an S-Rank Bangboo, you can switch targets without resetting the number of Signal Searches, allowing you to retain your guarantee. ※ This channel is a Bangboo Channel. The Search count for guar",
     "startTime": "2026-12-02T11:00:00+08:00",
-    "endTime": "2027-01-13T05:59:59+08:00",
+    "endTime": "2027-01-12T22:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
     "detailUrl": null
@@ -3717,6 +3717,18 @@
     "endTime": "2027-01-12T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/43f7090631ae4e044045fd2e9d09abef_6331123466476352234_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-f74f415ecbac",
+    "gameId": "zzz",
+    "title": "Version 3.5 Special Program Announcement",
+    "description": "Version 3.5 \"In Our Times\" Special Program Announcement",
+    "longDescription": "Dear Proxies, The Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program will begin on December 30 at 19:30 (UTC+8) ! Dawn breaks over Roscaelifer once again, and to commemorate the Completion Anniversary, the renowned songstress breaks out of her extended hiatus to take the stage! In the middle of this grand celebration, the Ridu Times keeps dropping one sensational scoop after another!? Our behind-the-scenes journalists will also be dropping by this program to bring you even more exclusive news ! We will also be dropping an exclusive redemption code during the livestream, so make sure ",
+    "startTime": "2026-12-25T11:00:00+08:00",
+    "endTime": "2026-12-30T12:30:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/f1ad550db2d17dccc0e1a21fd3683afd_1688120915753672446_transformed.png",
     "detailUrl": null
   }
 ]
