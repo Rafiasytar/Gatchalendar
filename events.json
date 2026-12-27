@@ -356,7 +356,7 @@
     "startTime": "2026-12-16T12:00:00+08:00",
     "endTime": "2027-01-07T05:59:59+08:00",
     "type": "BANNER",
-    "imageUrl": "https://endfield.wiki.gg/images/thumb/Scarlet_Claws_1_issue.png/255px-Scarlet_Claws_1_issue.png",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Scarlet_Claws_issue_1.png/255px-Scarlet_Claws_issue_1.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Arsenal_Exchange/Issues"
   },
   {
@@ -3300,6 +3300,18 @@
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651570"
   },
   {
+    "id": "wuwa-9696255c52d9",
+    "gameId": "wuwa",
+    "title": "Ascendant Aces",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/rtvfiu0bt91jytu32p8q1gl4h87q",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/456482"
+  },
+  {
     "id": "wuwa-1b8677b4ef9d",
     "gameId": "wuwa",
     "title": "Back to Solaris",
@@ -3312,6 +3324,30 @@
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/546269"
   },
   {
+    "id": "wuwa-976c5bc43e72",
+    "gameId": "wuwa",
+    "title": "Behold, New Federation's Tomorrow!",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/4dut43bbohhh78p4n0q61xdu7cbv",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651545"
+  },
+  {
+    "id": "wuwa-7e427daf3494",
+    "gameId": "wuwa",
+    "title": "Buffalo Gold Rush",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/brcju6ssgvnnpv0tnmhweytjyq0t",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651592"
+  },
+  {
     "id": "wuwa-edb43914e414",
     "gameId": "wuwa",
     "title": "Gifts of Wilderness",
@@ -3322,6 +3358,18 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/5o9ghzqhzshtu6sk8jotah2vveuo",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651217"
+  },
+  {
+    "id": "wuwa-93a1a7dd8cb2",
+    "gameId": "wuwa",
+    "title": "Square Up: Game of Fate",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-22T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/9xtiprx2opjnrvnfilw4kh7sdgft",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651107"
   },
   {
     "id": "wuwa-e94e89b3bc92",
@@ -3558,7 +3606,7 @@
     "description": "",
     "longDescription": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal Search Details • Before Signal Searching for Bangboo, Proxies should select an S-Rank Bangboo. Upon obtaining an S-Rank Bangboo through Signal Search, the Signal is guaranteed to be the selected S-Rank Bangboo. · Once you select an S-Rank Bangboo, you can switch targets without resetting the number of Signal Searches, allowing you to retain your guarantee. ※ This channel is a Bangboo Channel. The Search count for guar",
     "startTime": "2026-12-02T11:00:00+08:00",
-    "endTime": "2027-01-12T22:59:59+08:00",
+    "endTime": "2027-01-12T16:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
     "detailUrl": null
