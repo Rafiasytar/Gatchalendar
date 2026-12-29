@@ -408,6 +408,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Endmin!_Let%27s_Sort_the_Prezzies!"
   },
   {
+    "id": "endfield-fd56610189cd",
+    "gameId": "endfield",
+    "title": "Sanity Supply",
+    "description": "Limited-Time Event",
+    "longDescription": "Sanity Supply (Limited-Time Event).",
+    "startTime": "2026-12-31T04:00:00+08:00",
+    "endTime": "2027-01-07T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Sanity_Supply_event.png/480px-Sanity_Supply_event.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Sanity_Supply"
+  },
+  {
     "id": "gi-9e50e56b3c32",
     "gameId": "gi",
     "title": "To Temper Thyself and Journey Far",
@@ -1133,8 +1145,8 @@
     "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
     "description": "",
     "longDescription": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars... We cordially invite you to embark on this new interstellar journey With wisdom as your pen and courage as your ink, write your own unique chapter. Share inspiration, exchange insights, and journey hand in hand with fellow pathstriders among the stars, letting the radiance of thought and creativity illuminate the cosmic seas! Submit your strategy guide, share your exclusive tips, an",
-    "startTime": "2026-12-28T13:00:00+08:00",
-    "endTime": "2027-01-01T16:59:00+08:00",
+    "startTime": "2026-12-28T20:00:00+08:00",
+    "endTime": "2027-01-01T23:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2d0c8912cbfa6f5d4fca5cdb2d1ef09e_2245993431165717269.jpg",
     "detailUrl": null
@@ -3642,7 +3654,7 @@
     "description": "",
     "longDescription": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal Search Details • Before Signal Searching for Bangboo, Proxies should select an S-Rank Bangboo. Upon obtaining an S-Rank Bangboo through Signal Search, the Signal is guaranteed to be the selected S-Rank Bangboo. · Once you select an S-Rank Bangboo, you can switch targets without resetting the number of Signal Searches, allowing you to retain your guarantee. ※ This channel is a Bangboo Channel. The Search count for guar",
     "startTime": "2026-12-02T11:00:00+08:00",
-    "endTime": "2027-01-13T05:59:59+08:00",
+    "endTime": "2027-01-12T22:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
     "detailUrl": null
@@ -3809,8 +3821,8 @@
     "title": "Version 3.5 Special Program Announcement",
     "description": "Version 3.5 \"In Our Times\" Special Program Announcement",
     "longDescription": "Dear Proxies, The Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program will begin on December 30 at 19:30 (UTC+8) ! Dawn breaks over Roscaelifer once again, and to commemorate the Completion Anniversary, the renowned songstress breaks out of her extended hiatus to take the stage! In the middle of this grand celebration, the Ridu Times keeps dropping one sensational scoop after another!? Our behind-the-scenes journalists will also be dropping by this program to bring you even more exclusive news ! We will also be dropping an exclusive redemption code during the livestream, so make sure ",
-    "startTime": "2026-12-25T18:00:00+08:00",
-    "endTime": "2026-12-30T19:30:00+08:00",
+    "startTime": "2026-12-25T11:00:00+08:00",
+    "endTime": "2026-12-30T12:30:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/f1ad550db2d17dccc0e1a21fd3683afd_1688120915753672446_transformed.png",
     "detailUrl": null
