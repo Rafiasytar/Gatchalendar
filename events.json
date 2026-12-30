@@ -420,6 +420,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Sanity_Supply"
   },
   {
+    "id": "endfield-d2d00b66a2a9",
+    "gameId": "endfield",
+    "title": "Pallid Anomaly",
+    "description": "Sign-In Event",
+    "longDescription": "Pallid Anomaly (Sign-In Event).",
+    "startTime": "2026-12-31T12:00:00+08:00",
+    "endTime": "2027-01-07T06:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Pallid_Anomaly_sub-banner.png/480px-Pallid_Anomaly_sub-banner.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Pallid_Anomaly"
+  },
+  {
     "id": "gi-9e50e56b3c32",
     "gameId": "gi",
     "title": "To Temper Thyself and Journey Far",
@@ -3825,6 +3837,42 @@
     "endTime": "2026-12-30T19:30:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/25/f1ad550db2d17dccc0e1a21fd3683afd_1688120915753672446_transformed.png",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-a1b0ab0a06fe",
+    "gameId": "zzz",
+    "title": "Snap! Tracking Hot Topics!",
+    "description": "\"Snap! Tracking Hot Topics!\" Event Details",
+    "longDescription": "Event Duration 2027/01/01 10:00 (server time) – 2027/01/12 03:59 (server time) Event Rewards Requirements Reach Inter-Knot Lv. 20 and complete Main Story Chapter 1 - Intermission to participate. Gameplay Details • During the event, after completing the prerequisite commissions, Proxies can head to Sixth Street to find Sheila and participate in the new combat event. • During the event, 6 themed event stages will be available. • In all event stages, Proxies can use the \"Flash of Insight\" skill at the right moment to gain stage-exclusive filter buffs. Each successful use of the \"Flash of Insight\"",
+    "startTime": "2027-01-01T10:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/9ed02ea8967cae902f953de2576ec961_973903152468656366_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-edbecbdb7ad5",
+    "gameId": "zzz",
+    "title": "Surprises Are on the Way",
+    "description": "\"Surprises Are on the Way\" Event Details",
+    "longDescription": "Event Duration 2027/01/01 10:00 (server time) – 2027/01/12 03:59 (server time) Requirements Reach Inter-Knot Lv. 5 , and unlock the Event feature in the Main Story Prologue \"The Hare and the Proxy\" Event Details • During the event, log in for a total of 7 days to obtain Polychrome ×1,600 !",
+    "startTime": "2027-01-01T10:00:00+08:00",
+    "endTime": "2027-01-12T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/effd70b8bdcfcb3368202852deac842a_6771913011270759650_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "zzz-84ffdaec85b1",
+    "gameId": "zzz",
+    "title": "V3.4 Limited-Time Channels (Phase II)",
+    "description": "Featured: Kafka, Alice, Requiem Araneae, Practiced Perfection",
+    "longDescription": "Dear Proxies, The Agent and W-Engine Signal Search Event for this version includes the following content: \"Final Act's Nocturne\" Signal Search Details Event Duration: 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time) During the event, the reception rate for the limited S-Rank Agent Kafka (Electric - Anomaly) is significantly boosted! \"Requiem Araneae\" Signal Search Details Event Duration: 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time) During the event, the reception rate for the limited S-Rank W-Engine Requiem Araneae (Anomaly) is significantly boosted! \"Sworn to",
+    "startTime": "2027-01-01T12:00:00+08:00",
+    "endTime": "2027-01-21T14:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/15/a664f7036846e4322b5e267053ff201c_6662534458673024589_transformed.png",
     "detailUrl": null
   }
 ]
