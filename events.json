@@ -408,6 +408,18 @@
     "detailUrl": "https://endfield.wiki.gg/wiki/Endmin!_Let%27s_Sort_the_Prezzies!"
   },
   {
+    "id": "endfield-a6cb912175ab",
+    "gameId": "endfield",
+    "title": "Anniversary Monthly Pass",
+    "description": "Tribute Event",
+    "longDescription": "Anniversary Monthly Pass (Tribute Event).",
+    "startTime": "2026-12-27T12:00:00+08:00",
+    "endTime": "2027-02-01T04:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Anniversary_Monthly_Pass_event.png/480px-Anniversary_Monthly_Pass_event.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Anniversary_Monthly_Pass"
+  },
+  {
     "id": "endfield-fd56610189cd",
     "gameId": "endfield",
     "title": "Sanity Supply",
@@ -430,6 +442,18 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Pallid_Anomaly_sub-banner.png/480px-Pallid_Anomaly_sub-banner.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Pallid_Anomaly"
+  },
+  {
+    "id": "endfield-b613a15fb960",
+    "gameId": "endfield",
+    "title": "Cretaceous Ark",
+    "description": "Guide Event",
+    "longDescription": "Cretaceous Ark (Guide Event).",
+    "startTime": "2027-01-07T12:00:00+08:00",
+    "endTime": "2027-01-28T12:00:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Event_Placeholder_Image.png/480px-Event_Placeholder_Image.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Cretaceous_Ark"
   },
   {
     "id": "gi-9e50e56b3c32",
@@ -840,6 +864,18 @@
     "detailUrl": null
   },
   {
+    "id": "gi-716350707a49",
+    "gameId": "gi",
+    "title": "GI TCG: Heated Battle Mode",
+    "description": "\"Genius Invokation TCG\" Heated Battle Mode: Automatic Artistry",
+    "longDescription": "Event Rewards〓 〓Special Rules〓 ● In Heated Battle Mode: Automatic Artistry, Travelers must randomly draw characters and powerful supporting forces to form lineups and do consecutive battles . ● In Automatic Artistry, Character Cards have ATK stats. The higher the character's ATK is, the higher the DMG they deal. ● In Automatic Artistry, Character Cards have both levels and ranks. You can increase your characters' levels by selecting duplicate characters from the available rewards. Leveling up a character increases their ATK and Max HP. When your characters reach certain levels, you can ascend ",
+    "startTime": "2027-01-02T10:00:00+08:00",
+    "endTime": "2027-01-18T03:59:00+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2025/10/10/a066dbf310d6c4a5e2c22b1f8324b732_1404755613436123246_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "hsr-b8449dd2c677",
     "gameId": "hsr",
     "title": "Wishpower UP! Down with Voracity!",
@@ -1157,8 +1193,8 @@
     "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
     "description": "",
     "longDescription": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars... We cordially invite you to embark on this new interstellar journey With wisdom as your pen and courage as your ink, write your own unique chapter. Share inspiration, exchange insights, and journey hand in hand with fellow pathstriders among the stars, letting the radiance of thought and creativity illuminate the cosmic seas! Submit your strategy guide, share your exclusive tips, an",
-    "startTime": "2026-12-28T20:00:00+08:00",
-    "endTime": "2027-01-01T23:59:00+08:00",
+    "startTime": "2026-12-28T13:00:00+08:00",
+    "endTime": "2027-01-01T16:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2d0c8912cbfa6f5d4fca5cdb2d1ef09e_2245993431165717269.jpg",
     "detailUrl": null
@@ -3666,7 +3702,7 @@
     "description": "",
     "longDescription": "Dear Proxies, New Bangboo available in \"An Outstanding Partner\"! After the Version 3.4 update, the S-Rank Bangboo Sleepwalkerboo will permanently join the Bangboo Channel. Signal Search Details • Before Signal Searching for Bangboo, Proxies should select an S-Rank Bangboo. Upon obtaining an S-Rank Bangboo through Signal Search, the Signal is guaranteed to be the selected S-Rank Bangboo. · Once you select an S-Rank Bangboo, you can switch targets without resetting the number of Signal Searches, allowing you to retain your guarantee. ※ This channel is a Bangboo Channel. The Search count for guar",
     "startTime": "2026-12-02T11:00:00+08:00",
-    "endTime": "2027-01-13T05:59:59+08:00",
+    "endTime": "2027-01-12T22:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/98f750b10e4074018972aae1361c62a3_8112184875228765057_transformed.png",
     "detailUrl": null
