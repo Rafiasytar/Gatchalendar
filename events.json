@@ -112,9 +112,9 @@
     "gameId": "endfield",
     "title": "Moongleam Issue",
     "description": "Weapon Issue",
-    "longDescription": "Moongleam Issue - Arsenal Issue (weapon banner).",
+    "longDescription": "Moongleam  Issue - Arsenal Issue (weapon banner).",
     "startTime": "2026-11-05T12:00:00+08:00",
-    "endTime": "2027-01-07T05:59:59+08:00",
+    "endTime": "2027-01-07T05:59:00+08:00",
     "type": "BANNER",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Moongleam_Issue.png/255px-Moongleam_Issue.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Moongleam_Issue"
@@ -220,9 +220,9 @@
     "gameId": "endfield",
     "title": "Casual Roamer Issue",
     "description": "Weapon Issue",
-    "longDescription": "Casual Roamer Issue - Arsenal Issue (weapon banner).",
+    "longDescription": "Casual Roamer  Issue - Arsenal Issue (weapon banner).",
     "startTime": "2026-11-25T12:00:00+08:00",
-    "endTime": "2027-01-07T05:59:59+08:00",
+    "endTime": "2027-01-07T05:59:00+08:00",
     "type": "BANNER",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Casual_Roamer_Issue.png/255px-Casual_Roamer_Issue.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Casual_Roamer_Issue"
@@ -358,6 +358,18 @@
     "type": "BANNER",
     "imageUrl": "https://endfield.wiki.gg/images/thumb/Scarlet_Claws_Issue_1.png/255px-Scarlet_Claws_Issue_1.png",
     "detailUrl": "https://endfield.wiki.gg/wiki/Scarlet_Claws_Issue"
+  },
+  {
+    "id": "endfield-e1e71a0813fc",
+    "gameId": "endfield",
+    "title": "Scarlet Claws Issue #1",
+    "description": "Headhunting",
+    "longDescription": "Scarlet Claws  Issue #1 - Headhunting (operator banner).",
+    "startTime": "2026-12-16T12:00:00+08:00",
+    "endTime": "2027-01-07T05:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://endfield.wiki.gg/images/thumb/Scarlet_Claws_Issue_1.png/255px-Scarlet_Claws_Issue_1.png",
+    "detailUrl": "https://endfield.wiki.gg/wiki/Scarlet_Claws_Issue/1"
   },
   {
     "id": "endfield-d46d2dd1a357",
@@ -1181,8 +1193,8 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.8 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-12-19T13:00:00+08:00",
-    "endTime": "2027-02-01T03:59:00+08:00",
+    "startTime": "2026-12-19T06:00:00+08:00",
+    "endTime": "2027-01-31T20:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
     "detailUrl": null
@@ -1229,8 +1241,8 @@
     "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
     "description": "",
     "longDescription": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars... We cordially invite you to embark on this new interstellar journey With wisdom as your pen and courage as your ink, write your own unique chapter. Share inspiration, exchange insights, and journey hand in hand with fellow pathstriders among the stars, letting the radiance of thought and creativity illuminate the cosmic seas! Submit your strategy guide, share your exclusive tips, an",
-    "startTime": "2026-12-28T20:00:00+08:00",
-    "endTime": "2027-01-01T23:59:00+08:00",
+    "startTime": "2026-12-28T13:00:00+08:00",
+    "endTime": "2027-01-01T16:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2d0c8912cbfa6f5d4fca5cdb2d1ef09e_2245993431165717269.jpg",
     "detailUrl": null
