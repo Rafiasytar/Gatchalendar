@@ -876,6 +876,42 @@
     "detailUrl": null
   },
   {
+    "id": "gi-c6fc11f5dc0b",
+    "gameId": "gi",
+    "title": "Event Wish: Angel's Reverie",
+    "description": "Featured: Nicole",
+    "longDescription": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) 2027/01/05 18:00 — 2027/01/26 14:59 \"Clamor Within\" Nicole (Pyro) \"Childlike Dreams Cherished\" Prune (Anemo) \"Protector From Afar\" Thoma (Pyro) \"Chivalric Blossom\" Noelle (Geo) ● During this event wish, the event-exclusive 5-star character \"Clamor Within\" Nicole (Pyro) will receive a huge drop-rate boost ! ● During this event wish, the 4-star characters \"Childlike Dreams Cherished\" Prune (Anem",
+    "startTime": "2027-01-05T18:00:00+08:00",
+    "endTime": "2027-01-26T14:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/501ec2873bfc63395c4078bf750a7159_3486184585341043023_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-1fe113fce55b",
+    "gameId": "gi",
+    "title": "Event Wish: Epitome Invocation",
+    "description": "Featured: Angelos' Heptades (Catalyst) and Gest of the Mighty Wolf (Claymore)",
+    "longDescription": "Travelers, stock up on weapons and characters in \"Epitome Invocation\" to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Weapons (5-Star) Featured Weapons (4-Star) 2027/01/05 18:00 — 2027/01/26 14:59 Angelos' Heptades (Catalyst) Gest of the Mighty Wolf (Claymore) The Alley Flash (Sword) Wine and Song (Catalyst) Alley Hunter (Bow) Favonius Greatsword (Claymore) Dragon's Bane (Polearm) ● During this event wish, the event-exclusive 5-star weapons Angelos' Heptades (Catalyst) and Gest of the Mighty Wolf (Claymore) will receive a huge drop-rate boost ! ● Dur",
+    "startTime": "2027-01-05T18:00:00+08:00",
+    "endTime": "2027-01-26T14:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/2977028de62b1468a130607e364eb9fd_8936325215809275826_transformed.jpg",
+    "detailUrl": null
+  },
+  {
+    "id": "gi-3edb44f75e68",
+    "gameId": "gi",
+    "title": "Event Wish: The Northerly Wind's Song of Triumph",
+    "description": "Featured: Varka",
+    "longDescription": "Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat! 〓Event Wish Details〓 Event Wish Duration Promotional Character (5-Star) Featured Characters (4-Star) 2027/01/05 18:00 — 2027/01/26 14:59 \"Knight of Boreas\" Varka (Anemo) \"Childlike Dreams Cherished\" Prune (Anemo) \"Protector From Afar\" Thoma (Pyro) \"Chivalric Blossom\" Noelle (Geo) ● During this event wish, the event-exclusive 5-star character \"Knight of Boreas\" Varka (Anemo) will receive a huge drop-rate boost ! ● During this event wish, the 4-star characters \"Childlike Dreams Cherished\" Prune",
+    "startTime": "2027-01-05T18:00:00+08:00",
+    "endTime": "2027-01-26T14:59:00+08:00",
+    "type": "BANNER",
+    "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/dd04f1d069b22f11a683ef796852a9ed_7210029098932377280_transformed.jpg",
+    "detailUrl": null
+  },
+  {
     "id": "hsr-b8449dd2c677",
     "gameId": "hsr",
     "title": "Wishpower UP! Down with Voracity!",
@@ -1193,8 +1229,8 @@
     "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
     "description": "",
     "longDescription": "Hello, Trailblazers! Companions from another world have arrived! Character build guides for Ellen and Astra Yao, strategy considerations for the Treasures Lightward gameplay, clever combinations for Currency Wars... We cordially invite you to embark on this new interstellar journey With wisdom as your pen and courage as your ink, write your own unique chapter. Share inspiration, exchange insights, and journey hand in hand with fellow pathstriders among the stars, letting the radiance of thought and creativity illuminate the cosmic seas! Submit your strategy guide, share your exclusive tips, an",
-    "startTime": "2026-12-28T13:00:00+08:00",
-    "endTime": "2027-01-01T16:59:00+08:00",
+    "startTime": "2026-12-28T20:00:00+08:00",
+    "endTime": "2027-01-01T23:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/2d0c8912cbfa6f5d4fca5cdb2d1ef09e_2245993431165717269.jpg",
     "detailUrl": null
