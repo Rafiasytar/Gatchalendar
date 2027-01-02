@@ -1205,8 +1205,8 @@
     "title": "Nameless Honor Update",
     "description": "Version 4.8 \"Nameless Honor\" Update",
     "longDescription": "Dear Trailblazers, During the event, Trailblazers can increase their Nameless Honor level to obtain rewards such as Star Rail Passes, Self-Modeling Resins, and Tracks of Destiny . After unlocking Nameless Glory, you will immediately obtain Stellar Jade ×680 . In addition, increasing Nameless Honor levels will allow Trailblazers to obtain Light Cone Memory Shard ×1, Star Rail Special Pass ×4, a 4-star Light Cone of your choice, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, the universal Path material Tears of Dreams , and more! If the Trailblazer unlocks the Nameless Medal, in additi",
-    "startTime": "2026-12-19T00:00:00+08:00",
-    "endTime": "2027-01-31T14:59:00+08:00",
+    "startTime": "2026-12-19T13:00:00+08:00",
+    "endTime": "2027-02-01T03:59:00+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
     "detailUrl": null
@@ -3126,7 +3126,7 @@
     "description": "Limited-Time Event",
     "longDescription": null,
     "startTime": "2026-10-29T10:00:00+08:00",
-    "endTime": "2026-12-17T03:59:59+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/siskjojvga929nduvse1424n8ptr",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/484720"
@@ -3538,6 +3538,78 @@
     "type": "IN_GAME_EVENT",
     "imageUrl": "https://img.game8.co/4521401/cf972fa9fe34e2567f0de4e45a39af13.png/show",
     "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/603717"
+  },
+  {
+    "id": "wuwa-a8b24fbd3782",
+    "gameId": "wuwa",
+    "title": "Traces of the Past",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2026-12-31T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/9ldk5aa5msqdpmjghce6qhuz0u0w",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651570"
+  },
+  {
+    "id": "wuwa-daf958806b53",
+    "gameId": "wuwa",
+    "title": "Bountiful Crescendo",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2027-01-07T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/4275761/9da27892047354ac11aa10f31f884f89.png/show",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/458244"
+  },
+  {
+    "id": "wuwa-38a3cb2895c1",
+    "gameId": "wuwa",
+    "title": "Dream in the Shell",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2027-01-07T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/mjtw4tn2xnc0o4c6agzzpu85wr3a",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651560"
+  },
+  {
+    "id": "wuwa-ca9e103b124f",
+    "gameId": "wuwa",
+    "title": "New Federation: An Invitation",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2027-01-07T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/ka7j2fd5whbxn4uwv6fawk6lpjgg",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651525"
+  },
+  {
+    "id": "wuwa-14196c8f6e64",
+    "gameId": "wuwa",
+    "title": "Sync Simulation",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2027-01-07T10:00:00+08:00",
+    "endTime": "2027-01-14T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/djtx56ljpy1musrvqcig069es0gp",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/651549"
+  },
+  {
+    "id": "wuwa-d3866f91292b",
+    "gameId": "wuwa",
+    "title": "Chord Cleansing",
+    "description": "Limited-Time Event",
+    "longDescription": null,
+    "startTime": "2027-01-25T10:00:00+08:00",
+    "endTime": "2027-02-01T03:59:59+08:00",
+    "type": "IN_GAME_EVENT",
+    "imageUrl": "https://img.game8.co/3911426/29433b0424a78c40dc82c8c47006f7b7.png/show",
+    "detailUrl": "https://game8.co/games/Wuthering-Waves/archives/457211"
   },
   {
     "id": "zzz-7d977ab96434",
